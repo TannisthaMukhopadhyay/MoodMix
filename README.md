@@ -1,4 +1,4 @@
-# Mood Pacifier CLI
+# MoodMix (Mood Pacifier CLI)
 
 A lightweight Python command-line application that helps users narrow down their current emotional state, reflect briefly, and receive a curated quote alongside one English, one Hindi, and one Bengali song recommendation.
 
@@ -14,10 +14,8 @@ User reflections are **never saved, logged, or transmitted**. Everything runs lo
 
 ## Project Structure
 ```text
-mood-pacifier-cli/
-├── data/
-│   └── moods.json
-├── src/
-│   └── main.py
+MoodMix/
+├── data.json
+├── main.py
 ├── .gitignore
 └── README.md
