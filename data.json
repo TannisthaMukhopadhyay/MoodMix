@@ -1,0 +1,162 @@
+[
+  {
+    "id": 1,
+    "emotion": "Overwhelmed",
+    "reasons": [
+      "Too many deadlines piling up at once",
+      "Expectations feel heavier than capacity",
+      "Mental exhaustion from overthinking"
+    ],
+    "quote": "You do not have to see the whole staircase, just take the first step.",
+    "author": "Martin Luther King Jr.",
+    "songs": {
+      "english": "Fix You - Coldplay",
+      "hindi": "Safarnama - Lucky Ali",
+      "bengali": "Ekla Cholo Re - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 2,
+    "emotion": "Anxious",
+    "reasons": [
+      "Worrying about an outcome outside my control",
+      "Fear of making the wrong choice",
+      "Uncertainty about the near future"
+    ],
+    "quote": "We suffer more often in imagination than in reality.",
+    "author": "Seneca",
+    "songs": {
+      "english": "Breathe Me - Sia",
+      "hindi": "Kahin To - Rashid Ali & Vasundhara Das",
+      "bengali": "Ami Chini Go Chini Tomare - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 3,
+    "emotion": "Lonely",
+    "reasons": [
+      "Feeling misunderstood by people around me",
+      "Missing someone or an earlier phase of life",
+      "Being surrounded by people yet feeling disconnected"
+    ],
+    "quote": "The greatest thing in the world is to know how to belong to oneself.",
+    "author": "Michel de Montaigne",
+    "songs": {
+      "english": "The Night We Met - Lord Huron",
+      "hindi": "Kyon - Papon & Sunidhi Chauhan",
+      "bengali": "Purano Sei Diner Kotha - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 4,
+    "emotion": "Frustrated",
+    "reasons": [
+      "Putting in effort without seeing expected progress",
+      "Repeating the same mistake or hitting a block",
+      "Feeling unheard or unfairly judged"
+    ],
+    "quote": "Patience is bitter, but its fruit is sweet.",
+    "author": "Jean-Jacques Rousseau",
+    "songs": {
+      "english": "Let It Be - The Beatles",
+      "hindi": "Aashayein - KK & Salim Merchant",
+      "bengali": "Amaro Porano Jaha Chay - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 5,
+    "emotion": "Inadequate",
+    "reasons": [
+      "Comparing my pace to someone else's highlights",
+      "Imposter syndrome after a tough challenge",
+      "Feeling like my best still is not enough"
+    ],
+    "quote": "Comparison is the thief of joy.",
+    "author": "Theodore Roosevelt",
+    "songs": {
+      "english": "Vienna - Billy Joel",
+      "hindi": "Ilahi - Arijit Singh",
+      "bengali": "Alo Amar Alo - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 6,
+    "emotion": "Heartbroken",
+    "reasons": [
+      "Accepting that a chapter or bond has ended",
+      "Holding on to unspoken words",
+      "Grieving what could have been"
+    ],
+    "quote": "Ever has it been that love knows not its own depth until the hour of separation.",
+    "author": "Kahlil Gibran",
+    "songs": {
+      "english": "Someone Like You - Adele",
+      "hindi": "Channa Mereya - Arijit Singh",
+      "bengali": "Tumi Robe Nirobe - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 7,
+    "emotion": "Restless",
+    "reasons": [
+      "Feeling stuck in a monotonous routine",
+      "Having energy without a clear direction",
+      "Wanting change but unsure where to start"
+    ],
+    "quote": "Not all those who wander are lost.",
+    "author": "J.R.R. Tolkien",
+    "songs": {
+      "english": "Riptide - Vance Joy",
+      "hindi": "Phir Se Ud Chala - Mohit Chauhan",
+      "bengali": "Bhalobeshe Sakhi - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 8,
+    "emotion": "Guilty",
+    "reasons": [
+      "Regretting something I said or did",
+      "Feeling like I let myself or someone down",
+      "Struggling to forgive a past mistake"
+    ],
+    "quote": "Mistakes are always forgivable, if one has the courage to admit them.",
+    "author": "Bruce Lee",
+    "songs": {
+      "english": "Bridge Over Troubled Water - Simon & Garfunkel",
+      "hindi": "Kun Faya Kun - A.R. Rahman, Javed Ali & Mohit Chauhan",
+      "bengali": "Aaj Jyotsna Raate - Hemanta Mukherjee"
+    }
+  },
+  {
+    "id": 9,
+    "emotion": "Burned Out",
+    "reasons": [
+      "Running on empty without real rest",
+      "Losing spark for things I usually enjoy",
+      "Carrying responsibilities for too long nonstop"
+    ],
+    "quote": "Almost everything will work again if you unplug it for a few minutes, including you.",
+    "author": "Anne Lamott",
+    "songs": {
+      "english": "Weightless - Marconi Union",
+      "hindi": "Sham - Amit Trivedi",
+      "bengali": "Akash Bhora Surjo Tara - Rabindranath Tagore"
+    }
+  },
+  {
+    "id": 10,
+    "emotion": "Nostalgic",
+    "reasons": [
+      "Aching for simpler days that will not return",
+      "Missing old friends, places, or routines",
+      "Realizing how fast time has moved"
+    ],
+    "quote": "Memory is the diary that we all carry about with us.",
+    "author": "Oscar Wilde",
+    "songs": {
+      "english": "Yellow - Coldplay",
+      "hindi": "Woh Kagaz Ki Kashti - Jagjit Singh",
+      "bengali": "Ei Path Jodi Na Sesh Hoy - Hemanta Mukherjee & Sandhya Mukherjee"
+    }
+  }
+]
