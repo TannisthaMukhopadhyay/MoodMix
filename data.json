@@ -4,15 +4,15 @@
     "emotion": "Overwhelmed",
     "reasons": [
       "Too many deadlines piling up at once",
-      "Expectations feel heavier than capacity",
+      "Unsatisfied Expectations feel heavier",
       "Mental exhaustion from overthinking"
     ],
     "quote": "You do not have to see the whole staircase, just take the first step.",
     "author": "Martin Luther King Jr.",
     "songs": {
-      "english": "Fix You - Coldplay",
-      "hindi": "Safarnama - Lucky Ali",
-      "bengali": "Ekla Cholo Re - Rabindranath Tagore"
+      "english": "let me down",
+      "hindi": "Taare",
+      "bengali": "Ekla Cholo Re"
     }
   },
   {
@@ -26,9 +26,9 @@
     "quote": "We suffer more often in imagination than in reality.",
     "author": "Seneca",
     "songs": {
-      "english": "Breathe Me - Sia",
-      "hindi": "Kahin To - Rashid Ali & Vasundhara Das",
-      "bengali": "Ami Chini Go Chini Tomare - Rabindranath Tagore"
+      "english": "Alone",
+      "hindi": "Kisi Ki Muskurahaton..",
+      "bengali": "Prithibi ta naki.."
     }
   },
   {
@@ -42,9 +42,9 @@
     "quote": "The greatest thing in the world is to know how to belong to oneself.",
     "author": "Michel de Montaigne",
     "songs": {
-      "english": "The Night We Met - Lord Huron",
-      "hindi": "Kyon - Papon & Sunidhi Chauhan",
-      "bengali": "Purano Sei Diner Kotha - Rabindranath Tagore"
+      "english": "Lovely",
+      "hindi": "Chor",
+      "bengali": "Purano Sei Diner Kotha"
     }
   },
   {
@@ -58,9 +58,9 @@
     "quote": "Patience is bitter, but its fruit is sweet.",
     "author": "Jean-Jacques Rousseau",
     "songs": {
-      "english": "Let It Be - The Beatles",
-      "hindi": "Aashayein - KK & Salim Merchant",
-      "bengali": "Amaro Porano Jaha Chay - Rabindranath Tagore"
+      "english": "Let It Be",
+      "hindi": "Zindagi kaisi ye paheli..",
+      "bengali": "Uronto ghurnir.."
     }
   },
   {
@@ -74,9 +74,9 @@
     "quote": "Comparison is the thief of joy.",
     "author": "Theodore Roosevelt",
     "songs": {
-      "english": "Vienna - Billy Joel",
-      "hindi": "Ilahi - Arijit Singh",
-      "bengali": "Alo Amar Alo - Rabindranath Tagore"
+      "english": "Vienna",
+      "hindi": "Ilahi",
+      "bengali": "Megher o Gohonkaale"
     }
   },
   {
@@ -90,9 +90,9 @@
     "quote": "Ever has it been that love knows not its own depth until the hour of separation.",
     "author": "Kahlil Gibran",
     "songs": {
-      "english": "Someone Like You - Adele",
-      "hindi": "Channa Mereya - Arijit Singh",
-      "bengali": "Tumi Robe Nirobe - Rabindranath Tagore"
+      "english": "Someone Like You",
+      "hindi": "Jeena jeena",
+      "bengali": "Tumi jantei paro na"
     }
   },
   {
@@ -106,9 +106,9 @@
     "quote": "Not all those who wander are lost.",
     "author": "J.R.R. Tolkien",
     "songs": {
-      "english": "Riptide - Vance Joy",
-      "hindi": "Phir Se Ud Chala - Mohit Chauhan",
-      "bengali": "Bhalobeshe Sakhi - Rabindranath Tagore"
+      "english": "500 miles",
+      "hindi": "Haal kaisa hai janab ka",
+      "bengali": "Shomarohe.."
     }
   },
   {
@@ -122,9 +122,9 @@
     "quote": "Mistakes are always forgivable, if one has the courage to admit them.",
     "author": "Bruce Lee",
     "songs": {
-      "english": "Bridge Over Troubled Water - Simon & Garfunkel",
-      "hindi": "Kun Faya Kun - A.R. Rahman, Javed Ali & Mohit Chauhan",
-      "bengali": "Aaj Jyotsna Raate - Hemanta Mukherjee"
+      "english": "Bridge Over Troubled Water",
+      "hindi": "Samjhawan",
+      "bengali": "Bhromor"
     }
   },
   {
@@ -138,9 +138,9 @@
     "quote": "Almost everything will work again if you unplug it for a few minutes, including you.",
     "author": "Anne Lamott",
     "songs": {
-      "english": "Weightless - Marconi Union",
-      "hindi": "Sham - Amit Trivedi",
-      "bengali": "Akash Bhora Surjo Tara - Rabindranath Tagore"
+      "english": "Weightless",
+      "hindi": "Badatmeez dil",
+      "bengali": "Shukno patar nupur paaye"
     }
   },
   {
@@ -154,9 +154,9 @@
     "quote": "Memory is the diary that we all carry about with us.",
     "author": "Oscar Wilde",
     "songs": {
-      "english": "Yellow - Coldplay",
-      "hindi": "Woh Kagaz Ki Kashti - Jagjit Singh",
-      "bengali": "Ei Path Jodi Na Sesh Hoy - Hemanta Mukherjee & Sandhya Mukherjee"
+      "english": "You belong with me",
+      "hindi": "Wo din bhi kya din the",
+      "bengali": "Ei Path Jodi Na Sesh Hoy"
     }
   }
 ]
